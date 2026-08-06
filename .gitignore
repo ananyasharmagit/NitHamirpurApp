@@ -1,0 +1,24 @@
+# Node modules — never commit these, they are huge
+node_modules/
+
+# Production build output
+dist/
+
+# Vite cache
+.vite/
+
+# Environment variables — KEEP THIS SECRET
+.env
+.env.local
+.env.production
+
+# Firebase debug logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# macOS system files
+.DS_Store
+
+# Editor config
+.vscode/
