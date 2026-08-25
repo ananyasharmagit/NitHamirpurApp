@@ -1,4 +1,4 @@
-# React + Vite , application
+# React + Vite , application made by me
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules!
 
